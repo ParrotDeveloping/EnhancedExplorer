@@ -1,0 +1,6 @@
+[submodule "external/CodeWalker"]
+	path = external/CodeWalker
+	url = https://github.com/dexyfex/CodeWalker.git
+[submodule "external/RageOpenV"]
+	path = external/RageOpenV
+	url = https://github.com/Chiheb-Bacha/RageOpenV.git

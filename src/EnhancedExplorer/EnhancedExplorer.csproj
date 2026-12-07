@@ -1,0 +1,28 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net10.0-windows</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <UseWindowsForms>true</UseWindowsForms>
+    <!-- WPF is used only for the hardware-accelerated 3D model viewer (hosted in WinForms) -->
+    <UseWPF>true</UseWPF>
+    <ApplicationHighDpiMode>PerMonitorV2</ApplicationHighDpiMode>
+    <AssemblyName>EnhancedExplorer</AssemblyName>
+    <Product>Enhanced Explorer</Product>
+    <Version>0.8.0</Version>
+    <!-- controls are built in code, never in the designer -->
+    <NoWarn>$(NoWarn);WFO1000</NoWarn>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\EnhancedExplorer.Core\EnhancedExplorer.Core.csproj" />
+  </ItemGroup>
+
+  <!-- The mods loader (Ultimate ASI Loader as xinput1_4.dll + official RageOpenV.asi) is NOT shipped:
+       RageOpenV's author asks that its binary is not redistributed. The app downloads both from their
+       official GitHub releases into loader\ on the user's confirmation (LoaderDownloader). -->
+
+
+</Project>

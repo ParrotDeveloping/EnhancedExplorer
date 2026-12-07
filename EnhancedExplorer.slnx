@@ -1,0 +1,13 @@
+<Solution>
+  <Folder Name="/external/" />
+  <Folder Name="/external/CodeWalker/">
+    <Project Path="external/CodeWalker/CodeWalker.Core/CodeWalker.Core.csproj" />
+  </Folder>
+  <Folder Name="/src/">
+    <Project Path="src/EnhancedExplorer.Core/EnhancedExplorer.Core.csproj" />
+    <Project Path="src/EnhancedExplorer/EnhancedExplorer.csproj" />
+  </Folder>
+  <Folder Name="/tools/">
+    <Project Path="tools/EnhancedExplorer.Cli/EnhancedExplorer.Cli.csproj" />
+  </Folder>
+</Solution>

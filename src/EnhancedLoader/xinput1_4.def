@@ -1,0 +1,16 @@
+LIBRARY xinput1_4.dll
+EXPORTS
+    XInputGetState = P_XInputGetState @2
+    XInputSetState = P_XInputSetState @3
+    XInputGetCapabilities = P_XInputGetCapabilities @4
+    XInputEnable = P_XInputEnable @5
+    XInputGetBatteryInformation = P_XInputGetBatteryInformation @7
+    XInputGetKeystroke = P_XInputGetKeystroke @8
+    XInputGetAudioDeviceIds = P_XInputGetAudioDeviceIds @10
+    P_Ord100 @100 NONAME
+    P_Ord101 @101 NONAME
+    P_Ord102 @102 NONAME
+    P_Ord103 @103 NONAME
+    P_Ord104 @104 NONAME
+    P_Ord108 @108 NONAME
+    P_Ord109 @109 NONAME

@@ -1,0 +1,41 @@
+# build output
+bin/
+obj/
+build/
+publish/
+artifacts/
+.vs/
+*.user
+
+# third-party / copyrighted content that must never be published
+mods/DVa/
+*.zip
+
+# GTA V game assets
+*.rpf
+*.ydd
+*.ytd
+*.yft
+*.ydr
+*.ypt
+*.ybn
+*.ymap
+*.ytyp
+*.ycd
+*.awc
+*.dds
+*.blend
+*.blend1
+*.fbx
+*.obj
+
+# binaries (ASI plugins, loaders, native builds)
+*.asi
+*.dll
+*.exe
+*.o
+*.opp
+
+# runtime files
+*.log
+*.ini
