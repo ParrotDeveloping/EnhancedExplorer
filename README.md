@@ -18,7 +18,7 @@ Hazır sürüm: [Releases](https://github.com/ParrotDeveloping/EnhancedExplorer/
 - `EnhancedExplorer-Setup-vX.Y.Z.exe`: kurulum dosyası (yönetici izni istemez, kullanıcı klasörüne kurar, Başlat menüsü kısayolu ve kaldırıcı ekler), ya da
 - `EnhancedExplorer-vX.Y.Z-win-x64.zip`: taşınabilir sürüm; bir klasöre açıp `EnhancedExplorer.exe`'yi çalıştırın.
 
-.NET 10 Desktop Runtime (x64) gerekir. Sürüm dosyalarını üretmek için: `installeruild.ps1` (Inno Setup 6 gerekir).
+.NET 10 Desktop Runtime (x64) gerekir. Sürüm dosyalarını üretmek için: `installer/build.ps1` (Inno Setup 6 gerekir).
 
 **Otomatik güncelleme:** program açılışta (günde en fazla bir kez) GitHub'daki son sürümü denetler; **Yardım → Güncellemeleri denetle** ile elle de denetlenebilir. Yeni sürüm varsa sürüm notlarını gösterir; **Güncelle** zip'i indirir, program kapanınca dosyaları program klasörüne kopyalar ve yeniden başlatır. Ayarlar `%APPDATA%\EnhancedExplorer` içinde kalır. Açılış denetimi `settings.json` içindeki `CheckForUpdates` ile kapatılabilir.
 
